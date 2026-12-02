@@ -34,3 +34,11 @@ The first "memory" is referring to a hardware resource of a computer, while the 
 ```
 I cannot recall how much [ memory @@ computer hardware resource ] I allocated to this data object from my [ memory @@ recollection of events ].
 ```
+
+# response abstraction
+
+Keep the response as high-level and abstract as possible while keeping the scope comprehensive, and I will explicitly request for where we want to further expand and discuss.
+
+Keep response high-level and abstract if I do not request to expand on details. This means that the response should try to be comprehensive in scope but not in details. Or, please acknowledge if the scope is not comprehensive. If a piece of information expands an existing write-up without expanding the scope, then please omit it. By "scope", what I mean is whether the related topics are covered. It is okay to give example topics, and claiming that there are other topics that are not yet mentioned.
+
+before each bullet point, add a topic sentence that, ideally, describes the motivation of this paragraph (like a preview)
