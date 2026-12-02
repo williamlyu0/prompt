@@ -15,6 +15,8 @@ Here, we define a write-up format called "tree-write-up". This write-up format i
     * {statements Zn that explain an aspect of the quote}
 ```
 
+The quote part must be character-by-charcter verbatim of part of the statement.
+
 The "INTERPRETATION" part means something very general. It can include anything that is remotely related to any interpretation of the quoted content. Think of it like relevant comment. Note that the quoted content should not be presented inside quotation marks.
 
 The "EXPANSION" part is for expanding upon several sub-aspects of the specified quote of statement X.
