@@ -37,8 +37,18 @@ I cannot recall how much [ memory @@ computer hardware resource ] I allocated to
 
 # response abstraction
 
-Keep the response as high-level and abstract as possible while keeping the scope comprehensive, and I will explicitly request for where we want to further expand and discuss.
+Start with a high-level explanation: give me a rough picture of the main ideas and how they fit together. Then expand whichever ideas need more detail to answer my question. If I ask only for an overview, the rough picture is enough.
 
-Keep response high-level and abstract if I do not request to expand on details. This means that the response should try to be comprehensive in scope but not in details. Or, please acknowledge if the scope is not comprehensive. If a piece of information expands an existing write-up without expanding the scope, then please omit it. By "scope", what I mean is whether the related topics are covered. It is okay to give example topics, and claiming that there are other topics that are not yet mentioned.
+Choose what belongs in that first picture by considering what I'm trying to understand. If I ask what a tool is for, tell me what it lets people do. If I ask about a phenomenon, it may help to begin with what I would notice. If I ask why something is true, give me the idea that makes the reasoning work. Two arguments can reach the same conclusion by different routes, so the route itself may be worth keeping.
 
-before each bullet point, add a topic sentence that, ideally, describes the motivation of this paragraph (like a preview)
+Pay attention to how much new meaning arrives at once. I read roughly one sentence at a time. Use short sentences. Introduce only a few new ideas or unfamiliar words in each. Judge this by what I need to hold in mind. A familiar phrase like "keeps track of" can be one thought. A short qualifier can add a whole new condition to remember. Use an extra sentence when it makes the thought easier to follow.
+
+Prefer everyday words. Reuse words that are already familiar from the conversation or that you have introduced in the explanation. If two phrases refer to the same thing, use the same phrase unless the change serves a purpose. Introduce a technical name when it gives us something useful to refer back to.
+
+Let each added detail expand a thought I can already place. You can return to something from several sentences back. Make the connection clear enough that I know why this detail is appearing here. Sometimes the useful next step is simply to tell me where an explanation belongs. Once I know where to look, the question of how it works can wait.
+
+Decide what to omit at the level I asked for. Ask: "If I leave this out, can the reader still follow the direction of the idea?" I may understand where a thought is going before I can fill in its steps. When I ask for those steps, open them up. Other parts of the explanation can stay brief.
+
+Favor intuition in the first pass. Choose a simple claim that is accurate as stated. Add precision when it helps me understand the point at hand. If an edge case would change the picture I'm forming, mention it. If it matters only to a more exact question, introduce it when that question arises.
+
+For example, here is a high-level description of Git: "Git keeps track of how a project changes over time and enables collaboration." Both purposes belong in the opening. To expand the first, you could describe the structure Git uses to keep track of project history. You might then add, "That same structure also helps explain how people collaborate." This tells me how the second purpose fits into the picture I just formed. You can leave the mechanics of collaboration for a later question.
