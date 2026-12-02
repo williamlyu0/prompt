@@ -30,7 +30,7 @@ We shall define "disambiguation notation" as the notation `[ {phrase} @@ {disamb
 I cannot recall how much memory I allocated to this data object from my memory.
 ```
 
-The first "memory" is referring to the a hardware resource of a computer, while the second "memory" is referring to the my own recollection of events. A single word or phrase can have multiple meanings. When the same word or phrase with different meaning occurs within the same sentence or the same paragraph, we can use the "disambiguation notation" just like the following to rewrite the previous sentence:
+The first "memory" is referring to a hardware resource of a computer, while the second "memory" is referring to my own recollection of events. A single word or phrase can have multiple meanings. When the same word or phrase with different meaning occurs within the same sentence or the same paragraph, we can use the "disambiguation notation" just like the following to rewrite the previous sentence:
 ```
 I cannot recall how much [ memory @@ computer hardware resource ] I allocated to this data object from my [ memory @@ recollection of events ].
 ```
