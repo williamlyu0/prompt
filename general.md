@@ -1,6 +1,6 @@
 # tree-write-up
 
-Here, we define a write-up format called "tree-write-up". The following is the syntax of such "tree-write-up" format:
+Here, we define a write-up format called "tree-write-up". This write-up format is intended for clearly expressing a "main" train of thought without the details interrupting this train of thought. Any details elaborating part of the main train of thought can go into the child nodes as defined below. The following is the syntax of such "tree-write-up" format:
 ```
 * {statements X}
   * INTERPRETATION: {quote of part of X or empty for referencing the entirety of X}
